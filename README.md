@@ -1,10 +1,116 @@
-<h1 align="center">Hi 👋, I'm HuyHieu !</h1>
-<br>
+<div align="center">
 
-<p align = "center">
-  <img src = "https://github-readme-stats-sigma-five.vercel.app/api?username=huyhieu19&show_icons=true&theme=tokyonight" width = 400>
-  <img src = "https://github-readme-streak-stats.herokuapp.com?user=huyhieu19&theme=blue-green&hide_border=true" width = 400>
-</p>
+<!-- Header Banner matching Portfolio (#11071F -> #2B1250 -> #763CAC) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11071F,50:2B1250,100:763CAC&height=200&section=header&text=Hi%20there,%20I'm%20John%20(Huy%20Hieu)%20👋&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Back-end%20Software%20Engineer%20%E2%80%A2%20Building%20systems%20that%20scale&descSize=18&descColor=C084FC&descAlignY=62" width="100%" alt="Header Banner" />
 
-I'm a Software Engineer working in Hanoi, Vietnam.🥳 
-*BE
+<!-- Animated Role Subtitle matching portfolio.ts -->
+<a href="https://huyhieu19.github.io/portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1400&color=A855F7&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+AvePoint;Back-end+Developer+%E2%80%A2+C%23+%26+.NET;Building+Enterprise+EduTech+Platforms;Because+reliable+architecture+powers+every+great+experience." alt="Typing SVG" />
+</a>
+
+<br />
+
+<!-- Primary Personal Brand Portfolio CTA -->
+<a href="https://huyhieu19.github.io/portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_Personal_Portfolio-huyhieu19.github.io/portfolio-763CAC?style=for-the-badge&labelColor=11071F" alt="Personal Portfolio" />
+</a>
+<a href="mailto:huyhieuit.work@gmail.com">
+  <img src="https://img.shields.io/badge/Email-huyhieuit.work%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=11071F" alt="Email" />
+</a>
+<a href="https://github.com/huyhieu19">
+  <img src="https://img.shields.io/badge/GitHub-huyhieu19-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=11071F" alt="GitHub" />
+</a>
+
+</div>
+
+<br />
+
+---
+
+## ✨ About Me
+
+> **"Because reliable architecture powers every great experience."**
+
+I'm **John (Nguyen Huy Hieu)**, a **Back-end Software Engineer** based in **Hanoi, Vietnam** with **4+ years of experience** specializing in educational software management systems and scalable SaaS platforms.
+
+- 🔭 Currently working as a **Software Engineer at [AvePoint](https://www.avepoint.com/)**
+- 🎓 Key contributor to enterprise academic & lifelong learning platforms for **[NUS Singapore (L3AP)](https://l3ap.nus.edu.sg/)**
+- 🏗️ Focused on **C#, .NET, Clean Architecture, PostgreSQL**, REST APIs, caching, and resilient transactional workflows
+- 🌐 Visit my interactive bilingual portfolio (`ENG / VI`): **[huyhieu19.github.io/portfolio](https://huyhieu19.github.io/portfolio/)**
+- 📫 Reach me at: **[huyhieuit.work@gmail.com](mailto:huyhieuit.work@gmail.com)**
+
+---
+
+## 🌐 Personal Portfolio
+
+<div align="center">
+
+[![Visit My Portfolio](https://img.shields.io/badge/Explore_Full_Portfolio-Live_Site-763CAC?style=for-the-badge&logo=astro&logoColor=white&labelColor=1A0B2E)](https://huyhieu19.github.io/portfolio/)
+
+**Built with Astro 5 & Tailwind CSS v4** — featuring `ENG / VI` bilingual support, Dark/Light theme, work experience timeline, interactive skills orbit, and project showcases.
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Backend & Data**
+
+![C#](https://img.shields.io/badge/C%23-9B4F96?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MQTT / IoT](https://img.shields.io/badge/MQTT_%2F_IoT-10B981?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0B1020)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0B1020)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Category | Description | Stack & Links |
+| :--- | :--- | :--- | :--- |
+| **MStore — Retail & POS System** | `Featured Project` | Full-stack retail & POS inventory management platform using **C# .NET Clean Architecture**, FluentValidation, Domain Events, PostgreSQL & React. Supports SKU/barcode generation, batch & expiry tracking, pricing history, and real-time stock control. | `C#` `.NET` `PostgreSQL` `React` `TypeScript`<br />[Portfolio Details](https://huyhieu19.github.io/portfolio/#lab) |
+| **[NUS L3AP — Academic Portal](https://l3ap.nus.edu.sg/)** | `Enterprise EduTech` | Enterprise educational software management platform developed at **AvePoint** for the **National University of Singapore**. Powers scalable academic workflows, role-based access control, and high-availability backend services. | `C#` `.NET` `PostgreSQL` `REST API` `JavaScript`<br />[Live Portal](https://l3ap.nus.edu.sg/) · [AvePoint](https://www.avepoint.com/) |
+| **Smart Agriculture & IoT Automation** | `IoT & Automation` | End-to-end device management and automation platform combining a **C# .NET** backend (MQTT & background jobs), a cross-platform mobile app, and custom IoT hardware nodes. | `C# .NET` `MQTT` `SQL Server` `Mobile App` `IoT`<br />[Backend](https://github.com/huyhieu19/AgriculturalManagement) · [Mobile](https://github.com/huyhieu19/AgriculturalManagement-MobileApp) · [IoT](https://github.com/huyhieu19/AgriculturalManagerment_IoT) |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=huyhieu19&show_icons=true&bg_color=11071F&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&border_color=3B1E66&hide_border=false&include_all_commits=true" alt="HuyHieu GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=huyhieu19&background=11071F&border=3B1E66&stroke=3B1E66&ring=A855F7&fire=C084FC&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=A855F7&sideLabels=C084FC&dates=94A3B8" alt="HuyHieu GitHub Streak" />
+</div>
+
+<br />
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+Have a project or opportunity in mind? Feel free to reach out or explore my portfolio!
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-huyhieu19.github.io/portfolio-763CAC?style=flat-square&logo=googlechrome&logoColor=white)](https://huyhieu19.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-huyhieuit.work%40gmail.com-A855F7?style=flat-square&logo=gmail&logoColor=white)](mailto:huyhieuit.work@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@huyhieu19-1A0B2E?style=flat-square&logo=github&logoColor=white)](https://github.com/huyhieu19)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:763CAC,50:2B1250,100:11071F&height=90&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
