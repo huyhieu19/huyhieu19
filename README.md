@@ -27,29 +27,17 @@
 
 ---
 
-## ✨ About Me
+## About
 
-> **"Because reliable architecture powers every great experience."**
+I'm **John (Nguyen Huy Hieu)**, a **Back-end Software Engineer** based in **Hanoi, Vietnam** with **4+ years of experience** building educational software management systems and scalable SaaS platforms.
 
-I'm **John (Nguyen Huy Hieu)**, a **Back-end Software Engineer** based in **Hanoi, Vietnam** with **4+ years of experience** specializing in educational software management systems and scalable SaaS platforms.
+- Currently working as a **Software Engineer at [AvePoint](https://www.avepoint.com/)**
+- Key contributor to enterprise academic & lifelong learning platforms for **[NUS Singapore (L3AP)](https://l3ap.nus.edu.sg/)**
+- Focused on **C#, .NET, Clean Architecture, PostgreSQL**, REST APIs, caching, and transactional workflows
+- Portfolio: **[https://huyhieu19.github.io/portfolio/](https://huyhieu19.github.io/portfolio/)**
+- Contact: **[huyhieuit.work@gmail.com](mailto:huyhieuit.work@gmail.com)**
 
-- 🔭 Currently working as a **Software Engineer at [AvePoint](https://www.avepoint.com/)**
-- 🎓 Key contributor to enterprise academic & lifelong learning platforms for **[NUS Singapore (L3AP)](https://l3ap.nus.edu.sg/)**
-- 🏗️ Focused on **C#, .NET, Clean Architecture, PostgreSQL**, REST APIs, caching, and resilient transactional workflows
-- 🌐 Visit my interactive bilingual portfolio (`ENG / VI`): **[huyhieu19.github.io/portfolio](https://huyhieu19.github.io/portfolio/)**
-- 📫 Reach me at: **[huyhieuit.work@gmail.com](mailto:huyhieuit.work@gmail.com)**
-
----
-
-## 🌐 Personal Portfolio
-
-<div align="center">
-
-[![Visit My Portfolio](https://img.shields.io/badge/Explore_Full_Portfolio-Live_Site-763CAC?style=for-the-badge&logo=astro&logoColor=white&labelColor=1A0B2E)](https://huyhieu19.github.io/portfolio/)
-
-**Built with Astro 5 & Tailwind CSS v4** — featuring `ENG / VI` bilingual support, Dark/Light theme, work experience timeline, interactive skills orbit, and project showcases.
-
-</div>
+For a detailed overview of my experience and projects, visit **[huyhieu19.github.io/portfolio](https://huyhieu19.github.io/portfolio/)**.
 
 ---
 
