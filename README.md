@@ -93,7 +93,7 @@ I'm **John (Nguyen Huy Hieu)**, a **Back-end Software Engineer** based in **Hano
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=huyhieu19&show_icons=true&bg_color=11071F&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&border_color=3B1E66&hide_border=false&include_all_commits=true" alt="HuyHieu GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=huyhieu19&show_icons=true&bg_color=11071F&title_color=A855F7&icon_color=C084FC&text_color=E2E8F0&border_color=3B1E66&hide_border=false" alt="HuyHieu GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=huyhieu19&background=11071F&border=3B1E66&stroke=3B1E66&ring=A855F7&fire=C084FC&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=A855F7&sideLabels=C084FC&dates=94A3B8" alt="HuyHieu GitHub Streak" />
 </div>
 
