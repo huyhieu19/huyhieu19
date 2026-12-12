@@ -68,13 +68,56 @@ For a detailed overview of my experience and projects, visit **[huyhieu19.github
 
 ---
 
-## 🚀 Featured Projects
+## Architecture & Engineering Focus
 
-| Project | Category | Description | Stack & Links |
+| Area | Focus & Practices |
+| :--- | :--- |
+| **Distributed Systems & Messaging** | Event-Driven, Outbox Pattern, Idempotency, Retry/DLQ, RabbitMQ / MQTT |
+| **Database & Performance** | PostgreSQL Tuning, Execution Plans, Indexing, Caching Strategies, Transactions |
+| **Cloud, CI/CD & Containers** | Docker, Nginx, GitHub Actions, Cloud-ready SaaS Deployment |
+| **Observability & Reliability** | Structured Logging, Health Checks, OpenTelemetry, Resilience Patterns |
+| **Testing & Quality** | Clean Architecture, FluentValidation, Unit & Integration Testing |
+| **Auth & Security** | RBAC, OAuth 2.0 / OIDC, JWT, OWASP Best Practices |
+
+---
+
+## Featured Projects
+
+| Project | Category | Technical Highlights | Stack & Links |
 | :--- | :--- | :--- | :--- |
-| **MStore — Retail & POS System** | `Featured Project` | Full-stack retail & POS inventory management platform using **C# .NET Clean Architecture**, FluentValidation, Domain Events, PostgreSQL & React. Supports SKU/barcode generation, batch & expiry tracking, pricing history, and real-time stock control. | `C#` `.NET` `PostgreSQL` `React` `TypeScript`<br />[Portfolio Details](https://huyhieu19.github.io/portfolio/#lab) |
-| **[NUS L3AP — Academic Portal](https://l3ap.nus.edu.sg/)** | `Enterprise EduTech` | Enterprise educational software management platform developed at **AvePoint** for the **National University of Singapore**. Powers scalable academic workflows, role-based access control, and high-availability backend services. | `C#` `.NET` `PostgreSQL` `REST API` `JavaScript`<br />[Live Portal](https://l3ap.nus.edu.sg/) · [AvePoint](https://www.avepoint.com/) |
-| **Smart Agriculture & IoT Automation** | `IoT & Automation` | End-to-end device management and automation platform combining a **C# .NET** backend (MQTT & background jobs), a cross-platform mobile app, and custom IoT hardware nodes. | `C# .NET` `MQTT` `SQL Server` `Mobile App` `IoT`<br />[Backend](https://github.com/huyhieu19/AgriculturalManagement) · [Mobile](https://github.com/huyhieu19/AgriculturalManagement-MobileApp) · [IoT](https://github.com/huyhieu19/AgriculturalManagerment_IoT) |
+| **MStore — Retail & POS System** | `Featured Project` | 4-layer **Clean Architecture** (Domain/Application/Infrastructure/API); **Domain Events** + transactional stock, batch expiry & price history consistency; **FluentValidation** pipelines. | `C#` `.NET` `PostgreSQL` `React` `TypeScript`<br />[Portfolio Details](https://huyhieu19.github.io/portfolio/#lab) |
+| **[NUS L3AP — Academic Portal](https://l3ap.nus.edu.sg/)** | `Enterprise EduTech` | Core academic workflow APIs with strict multi-role **RBAC**; **PostgreSQL** query tuning and transactional workflows; backward-compatible SaaS API maintenance at **AvePoint**. | `C#` `.NET` `PostgreSQL` `REST API` `JavaScript`<br />[Live Portal](https://l3ap.nus.edu.sg/) · [AvePoint](https://www.avepoint.com/) |
+| **Smart Agriculture & IoT Automation** | `IoT & Automation` | Decoupled telemetry & device commands via **MQTT** pub/sub; background job scheduling for automated irrigation & threshold alerts; 3-repo split with clear protocol contracts. | `C# .NET` `MQTT` `SQL Server` `Mobile App` `IoT`<br />[Backend](https://github.com/huyhieu19/AgriculturalManagement) · [Mobile](https://github.com/huyhieu19/AgriculturalManagement-MobileApp) · [IoT](https://github.com/huyhieu19/AgriculturalManagerment_IoT) |
+
+### High-Level Architecture Flows
+
+```mermaid
+flowchart LR
+  subgraph MStore["MStore (Clean Architecture)"]
+    M1["React / TS SPA"] --> M2[".NET API + FluentValidation"]
+    M2 --> M3["Domain Events & Handlers"]
+    M3 --> M4[("PostgreSQL")]
+  end
+```
+
+```mermaid
+flowchart LR
+  subgraph L3AP["NUS L3AP (Enterprise EduTech)"]
+    L1["Web Client"] --> L2[".NET REST Services + RBAC"]
+    L2 --> L3[("Redis Cache")]
+    L2 --> L4[("PostgreSQL")]
+  end
+```
+
+```mermaid
+flowchart LR
+  subgraph IoT["Smart Agriculture & IoT"]
+    I1["IoT Nodes"] <--> I2["MQTT Broker"]
+    I2 <--> I3[".NET API & Scheduler"]
+    I3 --> I4[("SQL Server")]
+    I3 <--> I5["Mobile App"]
+  end
+```
 
 ---
 
