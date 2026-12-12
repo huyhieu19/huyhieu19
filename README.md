@@ -89,36 +89,6 @@ For a detailed overview of my experience and projects, visit **[huyhieu19.github
 | **[NUS L3AP — Academic Portal](https://l3ap.nus.edu.sg/)** | `Enterprise EduTech` | Core academic workflow APIs with strict multi-role **RBAC**; **PostgreSQL** query tuning and transactional workflows; backward-compatible SaaS API maintenance at **AvePoint**. | `C#` `.NET` `PostgreSQL` `REST API` `JavaScript`<br />[Live Portal](https://l3ap.nus.edu.sg/) · [AvePoint](https://www.avepoint.com/) |
 | **Smart Agriculture & IoT Automation** | `IoT & Automation` | Decoupled telemetry & device commands via **MQTT** pub/sub; background job scheduling for automated irrigation & threshold alerts; 3-repo split with clear protocol contracts. | `C# .NET` `MQTT` `SQL Server` `Mobile App` `IoT`<br />[Backend](https://github.com/huyhieu19/AgriculturalManagement) · [Mobile](https://github.com/huyhieu19/AgriculturalManagement-MobileApp) · [IoT](https://github.com/huyhieu19/AgriculturalManagerment_IoT) |
 
-### High-Level Architecture Flows
-
-```mermaid
-flowchart LR
-  subgraph MStore["MStore (Clean Architecture)"]
-    M1["React / TS SPA"] --> M2[".NET API + FluentValidation"]
-    M2 --> M3["Domain Events & Handlers"]
-    M3 --> M4[("PostgreSQL")]
-  end
-```
-
-```mermaid
-flowchart LR
-  subgraph L3AP["NUS L3AP (Enterprise EduTech)"]
-    L1["Web Client"] --> L2[".NET REST Services + RBAC"]
-    L2 --> L3[("Redis Cache")]
-    L2 --> L4[("PostgreSQL")]
-  end
-```
-
-```mermaid
-flowchart LR
-  subgraph IoT["Smart Agriculture & IoT"]
-    I1["IoT Nodes"] <--> I2["MQTT Broker"]
-    I2 <--> I3[".NET API & Scheduler"]
-    I3 --> I4[("SQL Server")]
-    I3 <--> I5["Mobile App"]
-  end
-```
-
 ---
 
 ## 📊 GitHub Activity
